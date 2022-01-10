@@ -19,14 +19,15 @@ TITLE_ASCII='\e[31m
  ╚═════╝ ╚══════╝╚═╝╚═╝  ╚═══╝   ╚═╝         ╚═╝    ╚═════╝  ╚═════╝ ╚══════╝╚══════╝     ╚═════╝╚══════╝╚═╝
 
                                     ≡≡≡≡≡ ≡≡≡≡≡ ≡≡≡≡≡ ≡≡≡≡≡ ≡≡≡≡≡
-                                          UPDATE:(1-9-2022)
                       GITHUB:(https://github.com/Coordinate-Cat/OSINT-TOOLS-CLI)
+                  COLLECTION:(https://github.com/CIPHER387/OSINT_STUFF_TOOL_COLLECTION)
                               AUTHOR:(https://github.com/Coordinate-Cat)
+                                          UPDATE:(1-10-2022)
                                     ≡≡≡≡≡ ≡≡≡≡≡ ≡≡≡≡≡ ≡≡≡≡≡ ≡≡≡≡≡
 
 ◣◥◤◢◣ ◥◤◆◥◤◢◣◥◤◢◣◥◤◢◣ ◥◤◆◥◤◢◣◥◤◢◣◥◤◢◣ ◥◤◆◥◤◢◣◥◤◢◣◥◤◢◣ ◥◤◆◥◤◢◣◥◤◢◣◥◤◢◣ ◥◤◆◥◤◢◣◥◤◢◣◥◤◢◣ ◥◤◆◥◤◢◣◥◤◢◣◥◤◢◣ ◥◤◆◥◤◢
 
-LOADING\e[31;5m...\e[m
+\e[31;5mLOADING...\e[m
 \e[31m\e[37m
 '
 
@@ -54,10 +55,12 @@ EXIT_ASCII='\e[32;5;7m
 \e[31m
 '
 ### [ Error hiding and alias loading in shopt ] ################################
+# REPLACE THIS WITH THE PATH WHERE YOUR .ZSHRC OR .BASHRC IS LOCATED
 clear && source $HOME/dotfiles/.zshrc
 
 ### [ Aliases ] ################################################################
-alias RESOURCE_CMD='zsh $SOCIAL_MEDIA && bash $RESOURCE'
+alias MAPS_GEOLOCATION_AND_TRANSPORT_CMD='zsh $MAPS_GEOLOCATION_AND_TRANSPORT && bash $MAPS_GEOLOCATION_AND_TRANSPORT'
+alias SOCIAL_MEDIA_CMD='zsh $SOCIAL_MEDIA && bash $SOCIAL_MEDIA'
 
 alias ERROR_CMD='clear && echo $ERROR_ASCII && sleep 3m;clear && echo "$menu" | _sf_main "$@"'
 alias EXIT_CMD='clear && echo $EXIT_ASCII && sleep 3m;kill $! wait $! 2>/dev/null sleep 1'
@@ -95,8 +98,8 @@ menu="
 "
 
 ### [ LIST OF FUNCTIONS TO ASSIGN TO THE LIST ] ################################
-_sf_0 ()  { ERROR_CMD }
-_sf_1 ()  { RESOURCE_CMD }
+_sf_0 ()  { MAPS_GEOLOCATION_AND_TRANSPORT_CMD }
+_sf_1 ()  { SOCIAL_MEDIA_CMD }
 _sf_2 ()  { ERROR_CMD }
 _sf_3 ()  { ERROR_CMD }
 _sf_4 ()  { ERROR_CMD }
@@ -145,4 +148,4 @@ _sf_select () {
     done
 }
 
-echo -e "$TITLE_ASCII" && sleep 4m;echo "$menu" | _sf_main "$@"
+echo -e "$TITLE_ASCII" && sleep 2m;echo "$menu" | _sf_main "$@"
