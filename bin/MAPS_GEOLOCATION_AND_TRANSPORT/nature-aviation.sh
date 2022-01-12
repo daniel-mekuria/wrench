@@ -114,4 +114,4 @@ _sf_select () {
     done
 }
 
-echo "TOC/\nMaps, Geolocation and Transport/\nNature Aviation" && sleep 1.5m;echo "$menu" | _sf_main "$@"
+echo "$menu" | _sf_main "$@"
