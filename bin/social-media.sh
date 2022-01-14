@@ -37,6 +37,7 @@ clear && source $HOME/dotfiles/.zshrc
 ### [ Aliases ] ################################################################
 alias TWITTER_CMD='zsh $TWITTER && bash $TWITTER'
 alias YOUTUBE_CMD='zsh $YOUTUBE && bash $YOUTUBE'
+alias TIKTOK_CMD='zsh $TIKTOK && bash $TIKTOK'
 
 alias ERROR_CMD='clear && echo $ERROR_ASCII && sleep 3m;clear && echo "$menu" | _sf_main "$@"'
 alias TOC_CMD='zsh $TOC && bash $TOC'
@@ -78,7 +79,7 @@ menu="
 # SNS URL PUSH
 _sf_0 ()   { TWITTER_CMD }
 _sf_1 ()   { YOUTUBE_CMD }
-_sf_2 ()   {  }
+_sf_2 ()   { TIKTOK_CMD }
 _sf_3 ()   {  }
 _sf_4 ()   {  }
 _sf_5 ()   {  }
