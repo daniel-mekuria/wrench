@@ -45,7 +45,7 @@ menu="
    Redirect Detective — tool that allows you to do a full trace of a URL Redirect
    Wheregoes.com — tool that allows you to do a full trace of a URL Redirect
    Spyoffers.com — tool that allows you to do a full trace of a URL Redirect
-  ﴚ [ BACK TO MAPS_GEOLOCATION_AND_TRANSPORT ]
+  ﴚ [ BACK TO DOMAIN_IP_LINKS ]
 "
 
 # CODE URL PUSH
